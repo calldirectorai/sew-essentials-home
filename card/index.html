@@ -377,7 +377,7 @@
 <section class="sec" data-section="visit" aria-labelledby="h-v"><h2 id="h-v">Visit the studio</h2>
 <span id="now"></span>
 <p style="margin:0 0 10px">3532 Urbana Pike, Suite F<br>Urbana, MD 21704</p>
-<dl class="hrs"><dt>Mon&ndash;Fri</dt><dd>10:30am&ndash;7:00pm</dd><dt>Saturday</dt><dd>10:00am&ndash;4:00pm</dd><dt>Sunday</dt><dd>Closed</dd></dl>
+<dl class="hrs"><dt>Mon&ndash;Fri</dt><dd>10:00am&ndash;7:00pm</dd><dt>Sat &amp; Sun</dt><dd>Closed</dd></dl>
 </section>
 
 <a class="ref" href="https://calldirector.ai/?ref=sew-essentials&amp;utm_source=wallet-card&amp;utm_medium=referral" target="_blank" rel="noopener" data-section="referral">
@@ -398,7 +398,7 @@ $('vcf').addEventListener('click',function(){
 var v=['BEGIN:VCARD','VERSION:3.0','N:Robb;Sonia;;;','FN:Sonia Robb','ORG:Sew Essentials: The Sewing Spot','TITLE:Founder & Lead Instructor','TEL;TYPE=WORK,VOICE:+12406980342','EMAIL;TYPE=INTERNET:mysewessentials@gmail.com','ADR;TYPE=WORK:;;3532 Urbana Pike\\, Suite F;Urbana;MD;21704;USA','URL:https://sewessentials.com','URL:https://sewessentials.com/card/','NOTE:Sewing classes\\, workshops\\, birthday parties\\, alterations and dressmaking in Urbana\\, MD.','END:VCARD'].join('\r\n');
 var b=new Blob([v],{type:'text/vcard;charset=utf-8'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='Sonia-Robb-Sew-Essentials.vcf';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(u);a.remove()},1500);toast('Contact ready to save')});
 $('share').addEventListener('click',function(){var d={title:'Sonia Robb | Sew Essentials',text:'Sewing classes, workshops, parties and alterations in Urbana, MD',url:'https://sewessentials.com/card/'};if(navigator.share){navigator.share(d).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(d.url).then(function(){toast('Link copied')})}else{prompt('Copy this link',d.url)}});
-(function(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),o=false;if(d>=1&&d<=5)o=m>=630&&m<1140;else if(d===6)o=m>=600&&m<960;var e=$('now');e.textContent=o?'Open now':'Closed now';e.style.background=o?'#E9F7EF':'#F1F1F1';e.style.color=o?'#14532D':'#444'})();
+(function(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),o=false;if(d>=1&&d<=5)o=m>=600&&m<1140;var e=$('now');e.textContent=o?'Open now':'Closed now';e.style.background=o?'#E9F7EF':'#F1F1F1';e.style.color=o?'#14532D':'#444'})();
 var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function t(v){return String(v==null?'':v).trim()}
