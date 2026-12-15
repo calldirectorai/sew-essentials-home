@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://sewessentials.com/card/</loc>
+    <lastmod>2026-12-15T20:02:26.280Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://sewessentials.com/birthday-party/</loc>
     <lastmod>2026-12-15T20:02:18.878Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -23,11 +28,6 @@
   <url>
     <loc>https://sewessentials.com/</loc>
     <lastmod>2026-12-15T20:01:44.328Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://sewessentials.com/card/</loc>
-    <lastmod>2026-12-15T20:01:27.453Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
