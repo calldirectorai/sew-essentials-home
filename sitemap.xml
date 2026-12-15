@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sewessentials.com/gallery/</loc>
-    <lastmod>2026-12-15T05:05:42.591Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://sewessentials.com/</loc>
-    <lastmod>2026-12-15T05:04:46.296Z</lastmod>
+    <lastmod>2026-12-15T05:06:18.614Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://sewessentials.com/card/</loc>
-    <lastmod>2026-12-15T02:19:46.525Z</lastmod>
+    <lastmod>2026-12-15T05:06:04.056Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://sewessentials.com/gallery/</loc>
+    <lastmod>2026-12-15T05:05:42.591Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
