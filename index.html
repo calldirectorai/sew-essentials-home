@@ -29,6 +29,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <!-- End SEO Meta Tags -->
+<meta name="sheet-data-url" content="https://app.calldirector.ai/api/public/landing-pages/7626/sheet-data">
 <script data-lp-token-hydrate>
 (function(){try{
   var slug="lp-muoxtq0n-eks9d";
@@ -319,6 +320,9 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div id="se-notice" role="status" hidden></div>
+
+<script>(function(){var n=document.getElementById('se-notice');if(!n)return;function t(v){return String(v==null?'':v).trim()}function e(s){return t(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}function pd(v){v=t(v);var m=v.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);if(m)return new Date(+m[1],+m[2]-1,+m[3]);m=v.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})/);if(m)return new Date(+m[3],+m[1]-1,+m[2]);return null}fetch('https://app.calldirector.ai/api/public/landing-pages/7626/sheet-data?t='+Date.now()).then(function(r){return r.ok?r.json():{data:[]}}).then(function(j){var d=new Date(),td=new Date(d.getFullYear(),d.getMonth(),d.getDate());var r=(j.data||[]).filter(function(r){if(!/^(yes|y|true|1)$/i.test(t(r['Show on site']))||!t(r['Message']))return false;var s=pd(r['Start']),en=pd(r['End']);return(!s||s<=td)&&(!en||en>=td)}).pop();if(!r)return;var l=t(r['Link']);n.innerHTML=e(r['Message'])+(/^https?:\/\//.test(l)?'<a href="'+e(l)+'">Learn more</a>':'');n.hidden=false}).catch(function(){})})();</script>
 <header><div class="w bar">
 <a class="brand" href="./" aria-label="Sew Essentials, The Sewing Spot, home"><img src="https://app.calldirector.ai/objects/quick-uploads/1683/cfcedbaa82fd0b3d.jpg" alt="" width="44" height="44"><span><b>Sew Essentials</b><small>The Sewing Spot</small></span></a>
 <button class="burger" id="bg" aria-expanded="false" aria-controls="nv" aria-label="Menu">&#9776;</button>
